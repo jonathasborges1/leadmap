@@ -1,0 +1,17 @@
+# Ambiente virtual
+.venv/
+
+# Banco de dados e exports gerados
+*.db
+*.csv
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Estado do browser (Playwright)
+.browser_state.json
+
+# macOS
+.DS_Store
+.claude
